@@ -606,6 +606,40 @@ footer{
         padding: 10px;
     }
 }
+/* mobile header for about and blog */
+@media screen and(max-width:768px){
+    .inner-header {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: nowrap;
+        padding: 12px 8px;
+        gap: 8px;
+    }
+
+    .inner-header .logo {
+        font-size: 23px;
+        flex-shrink: 0;
+    }
+
+    .inner-header .navbar {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-around;
+        flex: 1;
+        gap: 7px;
+        flex-wrap: nowrap;
+    }
+
+    .inner-header .navbar a {
+        font-size: 11px;
+        white-space: nowrap;
+        margin: 0;
+        padding: 0;
+    }
+}
 /* blog page */
 .blog-page{
     width: 90%;
